@@ -17,6 +17,16 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Saturday night instants after joint and integrating new melodic sequencers</title>
+      <itunes:author>MDS</itunes:author>
+      <description>Experimentation · High Energy · 133 BPM</description>
+      <guid isPermaLink="false">r2-941d885bf684</guid>
+      <pubDate>Sat, 14 Nov 2026 19:31:37 GMT</pubDate>
+      <enclosure url="https://mdsstream-api.mdsstream.workers.dev/audio/r2-941d885bf684" length="137775019" type="audio/mpeg"/>
+      <link>https://pablo-arias.github.io/mdsstream/#r2-941d885bf684</link>
+      <itunes:duration>3444</itunes:duration>
+    </item>
+    <item>
       <title>Mushroom season so don&apos;t expect nothing polished.mp3</title>
       <itunes:author>MDS</itunes:author>
       <description>Ambient techno · Focus · 133 BPM</description>

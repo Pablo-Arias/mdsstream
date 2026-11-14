@@ -1,6 +1,29 @@
 {
   "sets": [
     {
+      "id": "r2-941d885bf684",
+      "fileName": "MDS _ Experimentation _ High Energy _ 133 _ Saturday night instants after joint and integrating new melodic sequencers.mp3",
+      "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-941d885bf684",
+      "date": "2026-11-14T19:31:37.505Z",
+      "size": 137775019,
+      "type": "audio/mpeg",
+      "duration": 3444.4,
+      "title": "Saturday night instants after joint and integrating new melodic sequencers",
+      "authors": [
+        "MDS"
+      ],
+      "genres": [
+        "Experimentation"
+      ],
+      "objectives": [
+        {
+          "id": "high energy",
+          "label": "High Energy"
+        }
+      ],
+      "bpm": 133
+    },
+    {
       "id": "r2-95085d0ca537",
       "fileName": "MDS _ Ambient techno _ Focus _ 133 _ Mushroom season so don't expect nothing polished.mp3.mp3",
       "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-95085d0ca537",
