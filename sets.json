@@ -1,6 +1,29 @@
 {
   "sets": [
     {
+      "id": "r2-3af124feef47",
+      "fileName": "MDS _ Techno _ Experimentation _ 133 _ Experimenting: musicality.mp3",
+      "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-3af124feef47",
+      "date": "2026-12-19T16:43:36.669Z",
+      "size": 129927473,
+      "type": "audio/mpeg",
+      "duration": 3248.2,
+      "title": "Experimenting: musicality",
+      "authors": [
+        "MDS"
+      ],
+      "genres": [
+        "Techno"
+      ],
+      "objectives": [
+        {
+          "id": "experimentation",
+          "label": "Experimentation"
+        }
+      ],
+      "bpm": 133
+    },
+    {
       "id": "r2-941d885bf684",
       "fileName": "MDS _ Experimentation _ High Energy _ 133 _ Saturday night instants after joint and integrating new melodic sequencers.mp3",
       "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-941d885bf684",

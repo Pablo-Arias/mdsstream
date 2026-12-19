@@ -17,6 +17,16 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Experimenting: musicality</title>
+      <itunes:author>MDS</itunes:author>
+      <description>Techno · Experimentation · 133 BPM</description>
+      <guid isPermaLink="false">r2-3af124feef47</guid>
+      <pubDate>Sat, 19 Dec 2026 16:43:36 GMT</pubDate>
+      <enclosure url="https://mdsstream-api.mdsstream.workers.dev/audio/r2-3af124feef47" length="129927473" type="audio/mpeg"/>
+      <link>https://pablo-arias.github.io/mdsstream/#r2-3af124feef47</link>
+      <itunes:duration>3248</itunes:duration>
+    </item>
+    <item>
       <title>Saturday night instants after joint and integrating new melodic sequencers</title>
       <itunes:author>MDS</itunes:author>
       <description>Experimentation · High Energy · 133 BPM</description>
