@@ -17,6 +17,16 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sunday morning live with Paunchpad</title>
+      <itunes:author>MDS</itunes:author>
+      <description>Techno · Experimentation · 133 BPM</description>
+      <guid isPermaLink="false">r2-d327bc2c5378</guid>
+      <pubDate>Sun, 20 Dec 2026 11:32:53 GMT</pubDate>
+      <enclosure url="https://mdsstream-api.mdsstream.workers.dev/audio/r2-d327bc2c5378" length="110991482" type="audio/mpeg"/>
+      <link>https://pablo-arias.github.io/mdsstream/#r2-d327bc2c5378</link>
+      <itunes:duration>2775</itunes:duration>
+    </item>
+    <item>
       <title>Experimenting: musicality</title>
       <itunes:author>MDS</itunes:author>
       <description>Techno · Experimentation · 133 BPM</description>

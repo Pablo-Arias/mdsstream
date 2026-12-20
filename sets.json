@@ -1,6 +1,29 @@
 {
   "sets": [
     {
+      "id": "r2-d327bc2c5378",
+      "fileName": "MDS _ Techno _ Experimentation _ 133 _ Sunday morning live with Paunchpad.mp3",
+      "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-d327bc2c5378",
+      "date": "2026-12-20T11:32:53.183Z",
+      "size": 110991482,
+      "type": "audio/mpeg",
+      "duration": 2774.8,
+      "title": "Sunday morning live with Paunchpad",
+      "authors": [
+        "MDS"
+      ],
+      "genres": [
+        "Techno"
+      ],
+      "objectives": [
+        {
+          "id": "experimentation",
+          "label": "Experimentation"
+        }
+      ],
+      "bpm": 133
+    },
+    {
       "id": "r2-3af124feef47",
       "fileName": "MDS _ Techno _ Experimentation _ 133 _ Experimenting: musicality.mp3",
       "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-3af124feef47",
