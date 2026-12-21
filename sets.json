@@ -1,6 +1,29 @@
 {
   "sets": [
     {
+      "id": "r2-4f011768bb08",
+      "fileName": "MDS _ Techno _ Experimentation _ 133 _ Monday evening live.mp3",
+      "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-4f011768bb08",
+      "date": "2026-12-21T18:52:12.593Z",
+      "size": 143722605,
+      "type": "audio/mpeg",
+      "duration": 3593,
+      "title": "Monday evening live",
+      "authors": [
+        "MDS"
+      ],
+      "genres": [
+        "Techno"
+      ],
+      "objectives": [
+        {
+          "id": "experimentation",
+          "label": "Experimentation"
+        }
+      ],
+      "bpm": 133
+    },
+    {
       "id": "r2-d327bc2c5378",
       "fileName": "MDS _ Techno _ Experimentation _ 133 _ Polyrhythmic Sunday morning.mp3",
       "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-d327bc2c5378",
