@@ -17,6 +17,16 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The polyrhythmic micro house card all the way</title>
+      <itunes:author>MDS</itunes:author>
+      <description>Techno · Experimentation · 133 BPM</description>
+      <guid isPermaLink="false">r2-cbfbbe8350b2</guid>
+      <pubDate>Tue, 22 Dec 2026 16:26:32 GMT</pubDate>
+      <enclosure url="https://mdsstream-api.mdsstream.workers.dev/audio/r2-cbfbbe8350b2" length="134082285" type="audio/mpeg"/>
+      <link>https://pablo-arias.github.io/mdsstream/#r2-cbfbbe8350b2</link>
+      <itunes:duration>3352</itunes:duration>
+    </item>
+    <item>
       <title>Exploring the hypnotic low end</title>
       <itunes:author>MDS</itunes:author>
       <description>Techno · Experimentation · 133 BPM</description>

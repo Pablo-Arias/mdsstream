@@ -1,6 +1,29 @@
 {
   "sets": [
     {
+      "id": "r2-cbfbbe8350b2",
+      "fileName": "MDS _ Techno _ Experimentation _ 133 _ The polyrhythmic micro house card all the way.mp3",
+      "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-cbfbbe8350b2",
+      "date": "2026-12-22T16:26:32.746Z",
+      "size": 134082285,
+      "type": "audio/mpeg",
+      "duration": 3352,
+      "title": "The polyrhythmic micro house card all the way",
+      "authors": [
+        "MDS"
+      ],
+      "genres": [
+        "Techno"
+      ],
+      "objectives": [
+        {
+          "id": "experimentation",
+          "label": "Experimentation"
+        }
+      ],
+      "bpm": 133
+    },
+    {
       "id": "r2-448ae15b5c8e",
       "fileName": "MDS _ Techno _ Experimentation _ 133 _ Exploring the hypnotic low end.mp3",
       "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-448ae15b5c8e",
