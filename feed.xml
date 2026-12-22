@@ -17,6 +17,16 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Tuesday noon live</title>
+      <itunes:author>MDS</itunes:author>
+      <description>Techno · Experimentation · 133 BPM</description>
+      <guid isPermaLink="false">r2-448ae15b5c8e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:26:39 GMT</pubDate>
+      <enclosure url="https://mdsstream-api.mdsstream.workers.dev/audio/r2-448ae15b5c8e" length="159962427" type="audio/mpeg"/>
+      <link>https://pablo-arias.github.io/mdsstream/#r2-448ae15b5c8e</link>
+      <itunes:duration>3999</itunes:duration>
+    </item>
+    <item>
       <title>New sequencer for the win</title>
       <itunes:author>MDS</itunes:author>
       <description>Techno · Experimentation · 133 BPM</description>
