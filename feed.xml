@@ -17,6 +17,16 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Post winter trail mood, slower than usual</title>
+      <itunes:author>MDS</itunes:author>
+      <description>Techno · Experimentation · 110 BPM</description>
+      <guid isPermaLink="false">r2-6bf3234ed1ed</guid>
+      <pubDate>Sat, 26 Dec 2026 19:59:35 GMT</pubDate>
+      <enclosure url="https://mdsstream-api.mdsstream.workers.dev/audio/r2-6bf3234ed1ed" length="113148525" type="audio/mpeg"/>
+      <link>https://pablo-arias.github.io/mdsstream/#r2-6bf3234ed1ed</link>
+      <itunes:duration>2829</itunes:duration>
+    </item>
+    <item>
       <title>The polyrhythmic micro house card all the way</title>
       <itunes:author>MDS</itunes:author>
       <description>Techno · Experimentation · 133 BPM</description>

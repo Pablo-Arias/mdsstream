@@ -1,6 +1,29 @@
 {
   "sets": [
     {
+      "id": "r2-6bf3234ed1ed",
+      "fileName": "MDS _ Techno _ Experimentation _ 110 _ Post winter trail mood, slower than usual.mp3",
+      "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-6bf3234ed1ed",
+      "date": "2026-12-26T19:59:35.075Z",
+      "size": 113148525,
+      "type": "audio/mpeg",
+      "duration": 2828.7,
+      "title": "Post winter trail mood, slower than usual",
+      "authors": [
+        "MDS"
+      ],
+      "genres": [
+        "Techno"
+      ],
+      "objectives": [
+        {
+          "id": "experimentation",
+          "label": "Experimentation"
+        }
+      ],
+      "bpm": 110
+    },
+    {
       "id": "r2-cbfbbe8350b2",
       "fileName": "MDS _ Techno _ Experimentation _ 133 _ The polyrhythmic micro house card all the way.mp3",
       "url": "https://mdsstream-api.mdsstream.workers.dev/audio/r2-cbfbbe8350b2",
